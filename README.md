@@ -9,11 +9,6 @@ XCalendar is a feature-rich calendar application that provides multiple viewing 
 ## 📱 Screenshots & Demo
 
 ### **App Overview**
-| Android | iOS | Desktop                                                                                                                                  |
-|---------|-----|------------------------------------------------------------------------------------------------------------------------------------------|
-|<img src="https://github.com/Debanshu777/XCalendar/raw/main/assets/screenshots/android.gif" width="200" height="400" alt="Android Demo"> | <img src="https://github.com/Debanshu777/XCalendar/raw/main/assets/screenshots/ios.gif" width="200" height="400" alt="iOS Demo"> | <img src="https://github.com/Debanshu777/XCalendar/raw/main/assets/screenshots/desktop.gif" width="400" height="400" alt="Desktop Demo"> |
-
-### **Calendar Views**
 | View | Android | iOS | Desktop |
 |------|---------|-----|---------|
 | **Month View** | <img src="https://github.com/Debanshu777/XCalendar/raw/main/assets/screenshots/android_month.png" width="200" height="400" alt="Android Month"> | <img src="https://github.com/Debanshu777/XCalendar/raw/main/assets/screenshots/ios_month.png" width="200" height="400" alt="iOS Month"> | <img src="https://github.com/Debanshu777/XCalendar/raw/main/assets/screenshots/desktop_month.png" width="600" height="400" alt="Desktop Month"> |
